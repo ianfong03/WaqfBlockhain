@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341541116724",
+    "project_id": "waqf-blockchain-137d7",
+    "storage_bucket": "waqf-blockchain-137d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341541116724:android:99ef0db86c73a52f1e6361",
+        "android_client_info": {
+          "package_name": "com.example.waqfblockchain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo1n5XtfWsS7elwcFZ9np3Nfb4yc5JYbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
